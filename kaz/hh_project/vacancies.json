@@ -1,0 +1,908 @@
+{
+  "Junior": [
+    {
+      "name": "Junior Python Django разработчик",
+      "company": "Лямбда ДВ",
+      "salary": "60 000 - 90 000 ₽",
+      "url": "https://hh.ru/vacancy/junior_django_1"
+    },
+    {
+      "name": "Стажер Django",
+      "company": "Crunchyroll",
+      "salary": "50 000 - 80 000 ₽",
+      "url": "https://hh.ru/vacancy/intern_django_1"
+    },
+    {
+      "name": "Junior Django Developer",
+      "company": "Яндекс",
+      "salary": "70 000 - 100 000 ₽",
+      "url": "https://hh.ru/vacancy/yandex_junior_1"
+    },
+    {
+      "name": "Младший разработчик Django",
+      "company": "Mail.ru Group",
+      "salary": "65 000 - 95 000 ₽",
+      "url": "https://hh.ru/vacancy/mailru_junior_1"
+    },
+    {
+      "name": "Junior Django Backend Developer",
+      "company": "Авито",
+      "salary": "75 000 - 105 000 ₽",
+      "url": "https://hh.ru/vacancy/avito_junior_1"
+    },
+    {
+      "name": "Django Junior (первый опыт)",
+      "company": "ITC Holding",
+      "salary": "55 000 - 85 000 ₽",
+      "url": "https://hh.ru/vacancy/itc_junior_1"
+    },
+    {
+      "name": "Junior Python/Django",
+      "company": "QIWI",
+      "salary": "70 000 - 100 000 ₽",
+      "url": "https://hh.ru/vacancy/qiwi_junior_1"
+    },
+    {
+      "name": "Стажер-разработчик Django",
+      "company": "2ГИС",
+      "salary": "60 000 - 90 000 ₽",
+      "url": "https://hh.ru/vacancy/2gis_junior_1"
+    },
+    {
+      "name": "Junior Django Developer Remote",
+      "company": "InstaHR",
+      "salary": "65 000 - 95 000 ₽",
+      "url": "https://hh.ru/vacancy/instahr_junior_1"
+    },
+    {
+      "name": "Младший веб-разработчик Django",
+      "company": "Skyeng",
+      "salary": "70 000 - 100 000 ₽",
+      "url": "https://hh.ru/vacancy/skyeng_junior_1"
+    },
+    {
+      "name": "Junior Back-end Django",
+      "company": "Setka",
+      "salary": "62 000 - 92 000 ₽",
+      "url": "https://hh.ru/vacancy/setka_junior_1"
+    },
+    {
+      "name": "Junior Django Developer",
+      "company": "Сбербанк",
+      "salary": "75 000 - 105 000 ₽",
+      "url": "https://hh.ru/vacancy/sber_junior_1"
+    },
+    {
+      "name": "Разработчик Django (начальный уровень)",
+      "company": "Ozon",
+      "salary": "68 000 - 98 000 ₽",
+      "url": "https://hh.ru/vacancy/ozon_junior_1"
+    },
+    {
+      "name": "Junior Python Developer (Django)",
+      "company": "Tinkoff",
+      "salary": "72 000 - 102 000 ₽",
+      "url": "https://hh.ru/vacancy/tinkoff_junior_1"
+    },
+    {
+      "name": "Django Junior Backend",
+      "company": "Rostelecom",
+      "salary": "60 000 - 90 000 ₽",
+      "url": "https://hh.ru/vacancy/rostelecom_junior_1"
+    },
+    {
+      "name": "Стажер Python Django",
+      "company": "VK",
+      "salary": "65 000 - 95 000 ₽",
+      "url": "https://hh.ru/vacancy/vk_junior_1"
+    },
+    {
+      "name": "Junior Django Веб-разработчик",
+      "company": "Kaspersky",
+      "salary": "70 000 - 100 000 ₽",
+      "url": "https://hh.ru/vacancy/kaspersky_junior_1"
+    },
+    {
+      "name": "Django Junior (есть опыт на других стеках)",
+      "company": "Rambler",
+      "salary": "62 000 - 92 000 ₽",
+      "url": "https://hh.ru/vacancy/rambler_junior_1"
+    },
+    {
+      "name": "Junior Back-end (Python/Django)",
+      "company": "МТС",
+      "salary": "68 000 - 98 000 ₽",
+      "url": "https://hh.ru/vacancy/mts_junior_1"
+    },
+    {
+      "name": "Младший разработчик Python Django",
+      "company": "Wildberries",
+      "salary": "73 000 - 103 000 ₽",
+      "url": "https://hh.ru/vacancy/wildberries_junior_1"
+    },
+    {
+      "name": "Junior Django Developer (можно без опыта)",
+      "company": "Booking.com",
+      "salary": "75 000 - 105 000 ₽",
+      "url": "https://hh.ru/vacancy/booking_junior_1"
+    },
+    {
+      "name": "Django Junior разработчик",
+      "company": "Alibaba",
+      "salary": "70 000 - 100 000 ₽",
+      "url": "https://hh.ru/vacancy/alibaba_junior_1"
+    },
+    {
+      "name": "Junior Backend Django",
+      "company": "Coinbase",
+      "salary": "77 000 - 107 000 ₽",
+      "url": "https://hh.ru/vacancy/coinbase_junior_1"
+    },
+    {
+      "name": "Стажер-разработчик (Django)",
+      "company": "Expedia",
+      "salary": "69 000 - 99 000 ₽",
+      "url": "https://hh.ru/vacancy/expedia_junior_1"
+    },
+    {
+      "name": "Junior Python/Django Developer",
+      "company": "Badoo",
+      "salary": "71 000 - 101 000 ₽",
+      "url": "https://hh.ru/vacancy/badoo_junior_1"
+    },
+    {
+      "name": "Junior Django разработчик",
+      "company": "Grab",
+      "salary": "65 000 - 95 000 ₽",
+      "url": "https://hh.ru/vacancy/grab_junior_1"
+    },
+    {
+      "name": "Разработчик Python Django (начало карьеры)",
+      "company": "Gojek",
+      "salary": "63 000 - 93 000 ₽",
+      "url": "https://hh.ru/vacancy/gojek_junior_1"
+    },
+    {
+      "name": "Junior Web Developer Django",
+      "company": "Uber",
+      "salary": "76 000 - 106 000 ₽",
+      "url": "https://hh.ru/vacancy/uber_junior_1"
+    },
+    {
+      "name": "Junior Django Backend Developer",
+      "company": "Spotify",
+      "salary": "74 000 - 104 000 ₽",
+      "url": "https://hh.ru/vacancy/spotify_junior_1"
+    },
+    {
+      "name": "Стажер Django",
+      "company": "Google",
+      "salary": "78 000 - 108 000 ₽",
+      "url": "https://hh.ru/vacancy/google_junior_1"
+    },
+    {
+      "name": "Junior Django Developer",
+      "company": "Meta",
+      "salary": "79 000 - 109 000 ₽",
+      "url": "https://hh.ru/vacancy/meta_junior_1"
+    },
+    {
+      "name": "Junior Python/Django Developer",
+      "company": "Amazon",
+      "salary": "75 000 - 105 000 ₽",
+      "url": "https://hh.ru/vacancy/amazon_junior_1"
+    },
+    {
+      "name": "Django Junior Backend Developer",
+      "company": "Apple",
+      "salary": "80 000 - 110 000 ₽",
+      "url": "https://hh.ru/vacancy/apple_junior_1"
+    },
+    {
+      "name": "Младший разработчик Django",
+      "company": "Microsoft",
+      "salary": "77 000 - 107 000 ₽",
+      "url": "https://hh.ru/vacancy/microsoft_junior_1"
+    },
+    {
+      "name": "Junior Django Developer",
+      "company": "Netflix",
+      "salary": "76 000 - 106 000 ₽",
+      "url": "https://hh.ru/vacancy/netflix_junior_1"
+    },
+    {
+      "name": "Стажер Python Django",
+      "company": "Tesla",
+      "salary": "72 000 - 102 000 ₽",
+      "url": "https://hh.ru/vacancy/tesla_junior_1"
+    },
+    {
+      "name": "Junior Backend Django",
+      "company": "Twitter",
+      "salary": "75 000 - 105 000 ₽",
+      "url": "https://hh.ru/vacancy/twitter_junior_1"
+    },
+    {
+      "name": "Junior Django разработчик",
+      "company": "LinkedIn",
+      "salary": "78 000 - 108 000 ₽",
+      "url": "https://hh.ru/vacancy/linkedin_junior_1"
+    },
+    {
+      "name": "Django Junior Developer",
+      "company": "GitHub",
+      "salary": "77 000 - 107 000 ₽",
+      "url": "https://hh.ru/vacancy/github_junior_1"
+    },
+    {
+      "name": "Младший разработчик Python Django",
+      "company": "Slack",
+      "salary": "73 000 - 103 000 ₽",
+      "url": "https://hh.ru/vacancy/slack_junior_1"
+    },
+    {
+      "name": "Junior Django Backend",
+      "company": "Discord",
+      "salary": "74 000 - 104 000 ₽",
+      "url": "https://hh.ru/vacancy/discord_junior_1"
+    },
+    {
+      "name": "Junior Python/Django Developer",
+      "company": "Notion",
+      "salary": "71 000 - 101 000 ₽",
+      "url": "https://hh.ru/vacancy/notion_junior_1"
+    },
+    {
+      "name": "Django Junior Developer",
+      "company": "Figma",
+      "salary": "76 000 - 106 000 ₽",
+      "url": "https://hh.ru/vacancy/figma_junior_1"
+    },
+    {
+      "name": "Стажер Django",
+      "company": "Dropbox",
+      "salary": "75 000 - 105 000 ₽",
+      "url": "https://hh.ru/vacancy/dropbox_junior_1"
+    },
+    {
+      "name": "Junior Backend Django Developer",
+      "company": "Stripe",
+      "salary": "80 000 - 110 000 ₽",
+      "url": "https://hh.ru/vacancy/stripe_junior_1"
+    },
+    {
+      "name": "Junior Django разработчик",
+      "company": "Shopify",
+      "salary": "77 000 - 107 000 ₽",
+      "url": "https://hh.ru/vacancy/shopify_junior_1"
+    },
+    {
+      "name": "Django Junior Developer",
+      "company": "Zoom",
+      "salary": "73 000 - 103 000 ₽",
+      "url": "https://hh.ru/vacancy/zoom_junior_1"
+    },
+    {
+      "name": "Junior Django разработчик",
+      "company": "Leroy Merlin",
+      "salary": "62 000 - 92 000 ₽",
+      "url": "https://hh.ru/vacancy/lm_junior_1"
+    },
+    {
+      "name": "Стажер Django",
+      "company": "Пятёрочка",
+      "salary": "58 000 - 88 000 ₽",
+      "url": "https://hh.ru/vacancy/pyat_junior_1"
+    },
+    {
+      "name": "Junior Django Developer",
+      "company": "Ру-Тел",
+      "salary": "61 000 - 91 000 ₽",
+      "url": "https://hh.ru/vacancy/rutel_junior_1"
+    }
+  ],
+  "Middle": [
+    {
+      "name": "Middle Django Developer",
+      "company": "Яндекс",
+      "salary": "140 000 - 180 000 ₽",
+      "url": "https://hh.ru/vacancy/yandex_middle_1"
+    },
+    {
+      "name": "Django Developer (опыт 2-3 года)",
+      "company": "Mail.ru Group",
+      "salary": "130 000 - 170 000 ₽",
+      "url": "https://hh.ru/vacancy/mailru_middle_1"
+    },
+    {
+      "name": "Middle Back-end Django Developer",
+      "company": "Avito",
+      "salary": "145 000 - 185 000 ₽",
+      "url": "https://hh.ru/vacancy/avito_middle_1"
+    },
+    {
+      "name": "Middle Python/Django Developer",
+      "company": "Sber",
+      "salary": "150 000 - 190 000 ₽",
+      "url": "https://hh.ru/vacancy/sber_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "VK",
+      "salary": "135 000 - 175 000 ₽",
+      "url": "https://hh.ru/vacancy/vk_middle_1"
+    },
+    {
+      "name": "Middle Back-end (Django/Python)",
+      "company": "Tinkoff",
+      "salary": "155 000 - 195 000 ₽",
+      "url": "https://hh.ru/vacancy/tinkoff_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Kaspersky",
+      "salary": "140 000 - 180 000 ₽",
+      "url": "https://hh.ru/vacancy/kaspersky_middle_1"
+    },
+    {
+      "name": "Django Developer Middle Level",
+      "company": "Ozon",
+      "salary": "138 000 - 178 000 ₽",
+      "url": "https://hh.ru/vacancy/ozon_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Wildberries",
+      "salary": "148 000 - 188 000 ₽",
+      "url": "https://hh.ru/vacancy/wildberries_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle)",
+      "company": "Booking.com",
+      "salary": "160 000 - 200 000 ₽",
+      "url": "https://hh.ru/vacancy/booking_middle_1"
+    },
+    {
+      "name": "Middle Python Django Developer",
+      "company": "Alibaba",
+      "salary": "145 000 - 185 000 ₽",
+      "url": "https://hh.ru/vacancy/alibaba_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Coinbase",
+      "salary": "165 000 - 205 000 ₽",
+      "url": "https://hh.ru/vacancy/coinbase_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "Expedia",
+      "salary": "150 000 - 190 000 ₽",
+      "url": "https://hh.ru/vacancy/expedia_middle_1"
+    },
+    {
+      "name": "Middle Back-end Django",
+      "company": "Badoo",
+      "salary": "142 000 - 182 000 ₽",
+      "url": "https://hh.ru/vacancy/badoo_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle, 2+ лет опыта)",
+      "company": "Grab",
+      "salary": "135 000 - 175 000 ₽",
+      "url": "https://hh.ru/vacancy/grab_middle_1"
+    },
+    {
+      "name": "Middle Django Backend Developer",
+      "company": "Gojek",
+      "salary": "140 000 - 180 000 ₽",
+      "url": "https://hh.ru/vacancy/gojek_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Uber",
+      "salary": "158 000 - 198 000 ₽",
+      "url": "https://hh.ru/vacancy/uber_middle_1"
+    },
+    {
+      "name": "Django Backend Developer (Middle)",
+      "company": "Spotify",
+      "salary": "155 000 - 195 000 ₽",
+      "url": "https://hh.ru/vacancy/spotify_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Google",
+      "salary": "170 000 - 210 000 ₽",
+      "url": "https://hh.ru/vacancy/google_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Meta",
+      "salary": "175 000 - 215 000 ₽",
+      "url": "https://hh.ru/vacancy/meta_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "Amazon",
+      "salary": "160 000 - 200 000 ₽",
+      "url": "https://hh.ru/vacancy/amazon_middle_1"
+    },
+    {
+      "name": "Middle Django Backend Developer",
+      "company": "Apple",
+      "salary": "172 000 - 212 000 ₽",
+      "url": "https://hh.ru/vacancy/apple_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle)",
+      "company": "Microsoft",
+      "salary": "168 000 - 208 000 ₽",
+      "url": "https://hh.ru/vacancy/microsoft_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Netflix",
+      "salary": "165 000 - 205 000 ₽",
+      "url": "https://hh.ru/vacancy/netflix_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "Tesla",
+      "salary": "152 000 - 192 000 ₽",
+      "url": "https://hh.ru/vacancy/tesla_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Twitter",
+      "salary": "158 000 - 198 000 ₽",
+      "url": "https://hh.ru/vacancy/twitter_middle_1"
+    },
+    {
+      "name": "Django Backend Developer (Middle)",
+      "company": "LinkedIn",
+      "salary": "168 000 - 208 000 ₽",
+      "url": "https://hh.ru/vacancy/linkedin_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "GitHub",
+      "salary": "165 000 - 205 000 ₽",
+      "url": "https://hh.ru/vacancy/github_middle_1"
+    },
+    {
+      "name": "Django Middle Backend Developer",
+      "company": "Slack",
+      "salary": "155 000 - 195 000 ₽",
+      "url": "https://hh.ru/vacancy/slack_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Discord",
+      "salary": "158 000 - 198 000 ₽",
+      "url": "https://hh.ru/vacancy/discord_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle)",
+      "company": "Notion",
+      "salary": "148 000 - 188 000 ₽",
+      "url": "https://hh.ru/vacancy/notion_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Figma",
+      "salary": "162 000 - 202 000 ₽",
+      "url": "https://hh.ru/vacancy/figma_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "Dropbox",
+      "salary": "160 000 - 200 000 ₽",
+      "url": "https://hh.ru/vacancy/dropbox_middle_1"
+    },
+    {
+      "name": "Middle Django Backend Developer",
+      "company": "Stripe",
+      "salary": "175 000 - 215 000 ₽",
+      "url": "https://hh.ru/vacancy/stripe_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Shopify",
+      "salary": "168 000 - 208 000 ₽",
+      "url": "https://hh.ru/vacancy/shopify_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle)",
+      "company": "Zoom",
+      "salary": "155 000 - 195 000 ₽",
+      "url": "https://hh.ru/vacancy/zoom_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "ITC Holding",
+      "salary": "132 000 - 172 000 ₽",
+      "url": "https://hh.ru/vacancy/itc_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "QIWI",
+      "salary": "140 000 - 180 000 ₽",
+      "url": "https://hh.ru/vacancy/qiwi_middle_1"
+    },
+    {
+      "name": "Middle Django Backend Developer",
+      "company": "2ГИС",
+      "salary": "138 000 - 178 000 ₽",
+      "url": "https://hh.ru/vacancy/2gis_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "InstaHR",
+      "salary": "135 000 - 175 000 ₽",
+      "url": "https://hh.ru/vacancy/instahr_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Skyeng",
+      "salary": "140 000 - 180 000 ₽",
+      "url": "https://hh.ru/vacancy/skyeng_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle)",
+      "company": "Setka",
+      "salary": "137 000 - 177 000 ₽",
+      "url": "https://hh.ru/vacancy/setka_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Rostelecom",
+      "salary": "130 000 - 170 000 ₽",
+      "url": "https://hh.ru/vacancy/rostelecom_middle_1"
+    },
+    {
+      "name": "Django Backend (Middle Level)",
+      "company": "Rambler",
+      "salary": "135 000 - 175 000 ₽",
+      "url": "https://hh.ru/vacancy/rambler_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "МТС",
+      "salary": "142 000 - 182 000 ₽",
+      "url": "https://hh.ru/vacancy/mts_middle_1"
+    },
+    {
+      "name": "Middle Django Developer",
+      "company": "Leroy Merlin",
+      "salary": "138 000 - 178 000 ₽",
+      "url": "https://hh.ru/vacancy/lm_middle_1"
+    },
+    {
+      "name": "Django Developer (Middle)",
+      "company": "Пятёрочка",
+      "salary": "130 000 - 170 000 ₽",
+      "url": "https://hh.ru/vacancy/pyat_middle_1"
+    },
+    {
+      "name": "Middle Backend Django",
+      "company": "Ру-Тел",
+      "salary": "136 000 - 176 000 ₽",
+      "url": "https://hh.ru/vacancy/rutel_middle_1"
+    },
+    {
+      "name": "Django Middle Developer",
+      "company": "Svyaznoy",
+      "salary": "135 000 - 175 000 ₽",
+      "url": "https://hh.ru/vacancy/svyaz_middle_1"
+    },
+    {
+      "name": "Middle Django Backend Developer",
+      "company": "Eldorado",
+      "salary": "137 000 - 177 000 ₽",
+      "url": "https://hh.ru/vacancy/eldorado_middle_1"
+    }
+  ],
+  "Senior": [
+    {
+      "name": "Senior Django Developer",
+      "company": "Яндекс",
+      "salary": "250 000 - 350 000 ₽",
+      "url": "https://hh.ru/vacancy/yandex_senior_1"
+    },
+    {
+      "name": "Senior Back-end Django Developer",
+      "company": "Mail.ru Group",
+      "salary": "240 000 - 340 000 ₽",
+      "url": "https://hh.ru/vacancy/mailru_senior_1"
+    },
+    {
+      "name": "Django Lead Developer",
+      "company": "Avito",
+      "salary": "280 000 - 380 000 ₽",
+      "url": "https://hh.ru/vacancy/avito_senior_1"
+    },
+    {
+      "name": "Senior Python/Django Developer",
+      "company": "Sber",
+      "salary": "290 000 - 390 000 ₽",
+      "url": "https://hh.ru/vacancy/sber_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "VK",
+      "salary": "260 000 - 360 000 ₽",
+      "url": "https://hh.ru/vacancy/vk_senior_1"
+    },
+    {
+      "name": "Senior Django Backend Developer",
+      "company": "Tinkoff",
+      "salary": "310 000 - 410 000 ₽",
+      "url": "https://hh.ru/vacancy/tinkoff_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Kaspersky",
+      "salary": "270 000 - 370 000 ₽",
+      "url": "https://hh.ru/vacancy/kaspersky_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "Ozon",
+      "salary": "265 000 - 365 000 ₽",
+      "url": "https://hh.ru/vacancy/ozon_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Wildberries",
+      "salary": "285 000 - 385 000 ₽",
+      "url": "https://hh.ru/vacancy/wildberries_senior_1"
+    },
+    {
+      "name": "Django Lead Developer",
+      "company": "Booking.com",
+      "salary": "320 000 - 420 000 ₽",
+      "url": "https://hh.ru/vacancy/booking_senior_1"
+    },
+    {
+      "name": "Senior Python Django Developer",
+      "company": "Alibaba",
+      "salary": "295 000 - 395 000 ₽",
+      "url": "https://hh.ru/vacancy/alibaba_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Coinbase",
+      "salary": "340 000 - 440 000 ₽",
+      "url": "https://hh.ru/vacancy/coinbase_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "Expedia",
+      "salary": "310 000 - 410 000 ₽",
+      "url": "https://hh.ru/vacancy/expedia_senior_1"
+    },
+    {
+      "name": "Senior Back-end Django",
+      "company": "Badoo",
+      "salary": "280 000 - 380 000 ₽",
+      "url": "https://hh.ru/vacancy/badoo_senior_1"
+    },
+    {
+      "name": "Django Developer (Senior, 5+ лет опыта)",
+      "company": "Grab",
+      "salary": "270 000 - 370 000 ₽",
+      "url": "https://hh.ru/vacancy/grab_senior_1"
+    },
+    {
+      "name": "Senior Django Backend Developer",
+      "company": "Gojek",
+      "salary": "275 000 - 375 000 ₽",
+      "url": "https://hh.ru/vacancy/gojek_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Uber",
+      "salary": "315 000 - 415 000 ₽",
+      "url": "https://hh.ru/vacancy/uber_senior_1"
+    },
+    {
+      "name": "Django Backend Developer (Senior)",
+      "company": "Spotify",
+      "salary": "310 000 - 410 000 ₽",
+      "url": "https://hh.ru/vacancy/spotify_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Google",
+      "salary": "350 000 - 450 000 ₽",
+      "url": "https://hh.ru/vacancy/google_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Meta",
+      "salary": "360 000 - 460 000 ₽",
+      "url": "https://hh.ru/vacancy/meta_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "Amazon",
+      "salary": "330 000 - 430 000 ₽",
+      "url": "https://hh.ru/vacancy/amazon_senior_1"
+    },
+    {
+      "name": "Senior Django Backend Developer",
+      "company": "Apple",
+      "salary": "355 000 - 455 000 ₽",
+      "url": "https://hh.ru/vacancy/apple_senior_1"
+    },
+    {
+      "name": "Django Developer (Senior)",
+      "company": "Microsoft",
+      "salary": "345 000 - 445 000 ₽",
+      "url": "https://hh.ru/vacancy/microsoft_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Netflix",
+      "salary": "340 000 - 440 000 ₽",
+      "url": "https://hh.ru/vacancy/netflix_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "Tesla",
+      "salary": "305 000 - 405 000 ₽",
+      "url": "https://hh.ru/vacancy/tesla_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Twitter",
+      "salary": "320 000 - 420 000 ₽",
+      "url": "https://hh.ru/vacancy/twitter_senior_1"
+    },
+    {
+      "name": "Django Backend Developer (Senior)",
+      "company": "LinkedIn",
+      "salary": "345 000 - 445 000 ₽",
+      "url": "https://hh.ru/vacancy/linkedin_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "GitHub",
+      "salary": "340 000 - 440 000 ₽",
+      "url": "https://hh.ru/vacancy/github_senior_1"
+    },
+    {
+      "name": "Django Senior Backend Developer",
+      "company": "Slack",
+      "salary": "315 000 - 415 000 ₽",
+      "url": "https://hh.ru/vacancy/slack_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Discord",
+      "salary": "325 000 - 425 000 ₽",
+      "url": "https://hh.ru/vacancy/discord_senior_1"
+    },
+    {
+      "name": "Django Developer (Senior)",
+      "company": "Notion",
+      "salary": "295 000 - 395 000 ₽",
+      "url": "https://hh.ru/vacancy/notion_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Figma",
+      "salary": "335 000 - 435 000 ₽",
+      "url": "https://hh.ru/vacancy/figma_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "Dropbox",
+      "salary": "330 000 - 430 000 ₽",
+      "url": "https://hh.ru/vacancy/dropbox_senior_1"
+    },
+    {
+      "name": "Senior Django Backend Developer",
+      "company": "Stripe",
+      "salary": "360 000 - 460 000 ₽",
+      "url": "https://hh.ru/vacancy/stripe_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Shopify",
+      "salary": "345 000 - 445 000 ₽",
+      "url": "https://hh.ru/vacancy/shopify_senior_1"
+    },
+    {
+      "name": "Django Developer (Senior)",
+      "company": "Zoom",
+      "salary": "310 000 - 410 000 ₽",
+      "url": "https://hh.ru/vacancy/zoom_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "ITC Holding",
+      "salary": "240 000 - 340 000 ₽",
+      "url": "https://hh.ru/vacancy/itc_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "QIWI",
+      "salary": "265 000 - 365 000 ₽",
+      "url": "https://hh.ru/vacancy/qiwi_senior_1"
+    },
+    {
+      "name": "Senior Django Backend Developer",
+      "company": "2ГИС",
+      "salary": "260 000 - 360 000 ₽",
+      "url": "https://hh.ru/vacancy/2gis_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "InstaHR",
+      "salary": "255 000 - 355 000 ₽",
+      "url": "https://hh.ru/vacancy/instahr_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Skyeng",
+      "salary": "265 000 - 365 000 ₽",
+      "url": "https://hh.ru/vacancy/skyeng_senior_1"
+    },
+    {
+      "name": "Django Developer (Senior)",
+      "company": "Setka",
+      "salary": "260 000 - 360 000 ₽",
+      "url": "https://hh.ru/vacancy/setka_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Rostelecom",
+      "salary": "245 000 - 345 000 ₽",
+      "url": "https://hh.ru/vacancy/rostelecom_senior_1"
+    },
+    {
+      "name": "Django Backend (Senior Level)",
+      "company": "Rambler",
+      "salary": "258 000 - 358 000 ₽",
+      "url": "https://hh.ru/vacancy/rambler_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "МТС",
+      "salary": "268 000 - 368 000 ₽",
+      "url": "https://hh.ru/vacancy/mts_senior_1"
+    },
+    {
+      "name": "Senior Django Developer",
+      "company": "Leroy Merlin",
+      "salary": "258 000 - 358 000 ₽",
+      "url": "https://hh.ru/vacancy/lm_senior_1"
+    },
+    {
+      "name": "Django Lead Developer",
+      "company": "Пятёрочка",
+      "salary": "245 000 - 345 000 ₽",
+      "url": "https://hh.ru/vacancy/pyat_senior_1"
+    },
+    {
+      "name": "Senior Backend Django",
+      "company": "Ру-Тел",
+      "salary": "252 000 - 352 000 ₽",
+      "url": "https://hh.ru/vacancy/rutel_senior_1"
+    },
+    {
+      "name": "Django Senior Developer",
+      "company": "Svyaznoy",
+      "salary": "250 000 - 350 000 ₽",
+      "url": "https://hh.ru/vacancy/svyaz_senior_1"
+    },
+    {
+      "name": "Senior Django Backend Developer",
+      "company": "Eldorado",
+      "salary": "255 000 - 355 000 ₽",
+      "url": "https://hh.ru/vacancy/eldorado_senior_1"
+    }
+  ]
+}
