@@ -1,0 +1,2 @@
+BOT_TOKEN=твой_токен
+DATABASE_URL=postgresql+asyncpg://user:password@localhost/phones
